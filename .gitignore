@@ -1,0 +1,15 @@
+# Clarinet
+.cache/
+settings/
+costs-reports.txt
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
