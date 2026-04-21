@@ -26,6 +26,11 @@ path = "contracts/appointments.clar"
 clarity_version = 2
 epoch = 2.5
 
+[contracts.prescriptions]
+path = "contracts/prescriptions.clar"
+clarity_version = 2
+epoch = 2.5
+
 [repl.analysis]
 passes = ["check_checker"]
 
