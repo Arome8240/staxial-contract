@@ -1,0 +1,40 @@
+---
+id: 0
+name: Staxial Health System Testnet Deployment
+network: testnet
+stacks-node: "https://api.testnet.hiro.so"
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoind.testnet.stacks.co:18332"
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - contract-publish:
+            contract-name: health-token
+            expected-sender: ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM
+            cost: 100000
+            path: contracts/health-token.clar
+            anchor-block-only: true
+        - contract-publish:
+            contract-name: hospital-registry
+            expected-sender: ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM
+            cost: 150000
+            path: contracts/hospital-registry.clar
+            anchor-block-only: true
+        - contract-publish:
+            contract-name: patient-records
+            expected-sender: ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM
+            cost: 150000
+            path: contracts/patient-records.clar
+            anchor-block-only: true
+        - contract-publish:
+            contract-name: appointments
+            expected-sender: ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM
+            cost: 150000
+            path: contracts/appointments.clar
+            anchor-block-only: true
+        - contract-publish:
+            contract-name: prescriptions
+            expected-sender: ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM
+            cost: 150000
+            path: contracts/prescriptions.clar
+            anchor-block-only: true

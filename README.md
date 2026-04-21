@@ -30,15 +30,22 @@ This repository contains the smart contracts for a multi-hospital health managem
 - Access control and consent management
 - Audit trail for record access
 
-### 4. Appointments (Coming Soon)
-- Appointment booking
+### 4. Appointments
+- Appointment booking with hospitals
 - Payment in platform tokens
-- Status tracking
+- Doctor management and assignment
+- Status tracking (pending, confirmed, completed, cancelled)
+- Cancellation with refunds
+- Dispute resolution system
+- Platform fee management
 
-### 5. Prescriptions (Coming Soon)
-- Prescription issuance
-- Pharmacy verification
+### 5. Prescriptions
+- Prescription issuance by verified hospitals
+- Multiple medications per prescription
+- Pharmacy registry and verification
+- Prescription fulfillment tracking
 - Expiry management
+- Patient prescription history
 
 ## Development
 
@@ -72,16 +79,16 @@ clarinet test tests/health-token_test.ts
 
 ### Deployment
 
-#### Testnet
+See [DEPLOYMENT.md](./DEPLOYMENT.md) for detailed deployment instructions.
+
+#### Quick Start - Testnet
 ```bash
-clarinet deployments generate --testnet
-clarinet deployments apply -p deployments/default.testnet-plan.yaml
+clarinet deployments apply -p deployments/testnet-plan.yaml
 ```
 
-#### Mainnet
+#### Quick Start - Mainnet
 ```bash
-clarinet deployments generate --mainnet
-clarinet deployments apply -p deployments/default.mainnet-plan.yaml
+clarinet deployments apply -p deployments/mainnet-plan.yaml --mainnet
 ```
 
 ## Architecture
